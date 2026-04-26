@@ -1,0 +1,23 @@
+<Configuration status = "info">
+    <Properties>
+        <Property name = "Layout">%d [%t] %-5level %logger - %m%n</Property>
+    </Properties>
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${Layout}" />
+        </Console>
+        <File name="LogFile" fileName="app.log">
+            <PatternLayout pattern="${Layout}" />
+        </File>
+    </Appenders>
+
+    <Loggers>
+        <Logger name = "com.p2p" level="info" additivity="false" >
+            <AppenderRef ref="LogFile" />
+            <AppenderRef ref="Console" />
+        </Logger>
+        <Root level = "error">
+            <AppenderRef ref="Console" />
+        </Root>
+    </Loggers>
+</Configuration>

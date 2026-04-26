@@ -1,0 +1,18 @@
+2026-04-26 13:08:16,520 INFO c.p.s.LoanService [main] Memulai pengajuan loan, amount: 100000
+2026-04-26 13:08:16,527 WARN c.p.s.LoanService [main] Loan REJECTED, credit score: 500
+2026-04-26 13:08:16,557 INFO c.p.s.LoanService [main] Memulai pengajuan loan, amount: 100000
+2026-04-26 13:08:16,558 INFO c.p.s.LoanService [main] Loan APPROVED, credit score: 700
+2026-04-26 13:08:16,560 INFO c.p.s.LoanService [main] Memulai pengajuan loan, amount: 0
+2026-04-26 13:08:16,561 ERROR c.p.s.LoanService [main] GAGAL: Amount tidak valid: 0
+2026-04-26 13:08:16,604 INFO c.p.s.LoanService [main] Memulai pengajuan loan, amount: 1000
+2026-04-26 13:08:16,606 ERROR c.p.s.LoanService [main] GAGAL: Borrower belum terverifikasi
+2026-04-26 13:48:56,409 INFO c.p.s.LoanService [main] Memulai pengajuan loan, amount: 0
+2026-04-26 13:48:56,410 ERROR c.p.s.LoanService [main] GAGAL: Amount tidak valid: 0
+2026-04-26 13:53:22,840 [main] INFO  com.p2p.service.LoanService - Memulai pengajuan loan, amount: 100000
+2026-04-26 13:53:22,843 [main] WARN  com.p2p.service.LoanService - Loan REJECTED, credit score: 500
+2026-04-26 13:53:22,857 [main] INFO  com.p2p.service.LoanService - Memulai pengajuan loan, amount: 100000
+2026-04-26 13:53:22,857 [main] INFO  com.p2p.service.LoanService - Loan APPROVED, credit score: 700
+2026-04-26 13:53:22,859 [main] INFO  com.p2p.service.LoanService - Memulai pengajuan loan, amount: 0
+2026-04-26 13:53:22,860 [main] ERROR com.p2p.service.LoanService - GAGAL: Amount tidak valid: 0
+2026-04-26 13:53:22,861 [main] INFO  com.p2p.service.LoanService - Memulai pengajuan loan, amount: 1000
+2026-04-26 13:53:22,862 [main] ERROR com.p2p.service.LoanService - GAGAL: Borrower belum terverifikasi
